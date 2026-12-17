@@ -8,6 +8,7 @@
 ## Some of my contributions :construction_worker:
 | Repo    | What it does? |
 | -------- | ------- |
+| [disTrain](https://github.com/cyborgdnx/disTrain) | Distributed training engine for sequence-to-function (S2F) models | 
 | [tangermeme](https://github.com/jmschrei/tangermeme)  | Inspects what exactly a sequence-to-function (S2F) model has learned from the genomic sequences   |
 | [Alphagenome_FT_MPRA](https://github.com/Al-Murphy/alphagenome_FT_MPRA) | For fine-tuning generalist S2F models on MPRA data     |
 
